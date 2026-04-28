@@ -1,0 +1,89 @@
+{
+  "aseguradoras": [
+    {
+      "id": "THONA",
+      "nombre": "Thona",
+      "planes": ["PLAN_BASICO", "PLAN_PREMIUM", "PLAN_FAMILIAR"]
+    },
+    {
+      "id": "PLANSEGURO",
+      "nombre": "Plan Seguro",
+      "planes": ["PLAN_ESTANDAR", "PLAN_GOLD", "PLAN_PLATINUM"]
+    }
+  ],
+  "hospitales": [
+    {
+      "id": "HSP_1",
+      "nombre": "Hospital Central",
+      "email": "ingresos@hospital.demo",
+      "telefono": "+52-55-1234-5678",
+      "direccion": "Av. Reforma 123, CDMX"
+    },
+    {
+      "id": "HSP_2",
+      "nombre": "Clínica San José",
+      "email": "admisiones@clinicasanjose.demo",
+      "telefono": "+52-55-9876-5432",
+      "direccion": "Calle Insurgentes 456, CDMX"
+    }
+  ],
+  "tabulador": [
+    {
+      "codigo": "RX_TORAX",
+      "tipo": "ESTUDIO",
+      "precio": 800
+    },
+    {
+      "codigo": "CONS_EXT",
+      "tipo": "PROCEDIMIENTO",
+      "precio": 650
+    },
+    {
+      "codigo": "LAB_HEMO",
+      "tipo": "ESTUDIO",
+      "precio": 450
+    },
+    {
+      "codigo": "CIRU_APEN",
+      "tipo": "PROCEDIMIENTO",
+      "precio": 25000
+    },
+    {
+      "codigo": "MED_ANTI",
+      "tipo": "INSUMO",
+      "precio": 120
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "U1",
+      "nombre": "Ana Ejecutivo",
+      "telefono": "+52-55-1111-1111",
+      "email": "ana@ehealth.demo"
+    },
+    {
+      "id": "U2",
+      "nombre": "Luis Coordinador",
+      "telefono": "+52-55-2222-2222",
+      "email": "luis@ehealth.demo"
+    },
+    {
+      "id": "U3",
+      "nombre": "Marta Gerente",
+      "telefono": "+52-55-3333-3333",
+      "email": "marta@ehealth.demo"
+    }
+  ],
+  "casos": [],
+  "kpis": [
+    {
+      "nivelServicioSeg": 18,
+      "abandonadasPct": 2.1,
+      "nivelAtencionPct": 96,
+      "siniestros": 42,
+      "reservas": 18,
+      "pases": 57,
+      "tareas": 9
+    }
+  ]
+}

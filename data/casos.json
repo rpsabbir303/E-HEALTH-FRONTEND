@@ -1,0 +1,1608 @@
+[
+  {
+    "id": "CASO_001",
+    "numeroAutorizacion": "TH-ABC123",
+    "numeroSiniestro": "SIN-2026-001",
+    "createdAt": "2026-01-12T10:30:00.000Z",
+    "updatedAt": "2026-01-12T14:45:00.000Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_CENTRAL",
+    "poliza": "POL-2024-001234",
+    "estado": "ENVIADO_HOSPITAL",
+    "portalToken": "TOKEN_001",
+    "insuredToken": "INS_abc123",
+    "doctorToken": "DOC_hosp001",
+    "tiempoLlamada": 245,
+    "datosReporte": {
+      "reportadoPor": "María López Hernández",
+      "entidadFederativa": "JAL",
+      "municipio": "Guadalajara",
+      "tipoContacto": "HOSPITAL",
+      "telefonoContacto": "33 1234 5678"
+    },
+    "asegurado": {
+      "id": "ASG_001",
+      "nombre": "Carlos",
+      "paterno": "González",
+      "materno": "Ramírez",
+      "sexo": "M",
+      "fechaNacimiento": "2015-05-12",
+      "edadAnios": 10,
+      "telefono": "33 9876 5432",
+      "familiarResponsable": "Ana Ramírez Torres"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-001234",
+      "codigoCliente": "CLI-456789",
+      "contratante": "Escuela Primaria Benito Juárez",
+      "codigoAsegurado": "ASG-001234",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "nivelEscolar": "PRIMARIA",
+      "verificadoSICAS": true
+    },
+    "datosSiniestro": {
+      "fechaAccidente": "2026-01-12",
+      "horaAccidente": "10:15",
+      "descripcion": "El alumno sufrió una caída durante el recreo mientras jugaba futbol. Presenta dolor en el tobillo derecho con inflamación visible.",
+      "tipoLesion": "ESGUINCE_TORCEDURA"
+    },
+    "datosSeguimiento": {
+      "tipoAtencion": "URGENCIAS",
+      "cie10Codes": [
+        {
+          "codigo": "S93.4",
+          "descripcion": "Esguince y torcedura del tobillo"
+        }
+      ],
+      "cptCodes": [
+        "99284"
+      ]
+    },
+    "hospitalEmail": {
+      "hospitalId": "HOSP_017",
+      "hospitalNombre": "Hospital Civil de Guadalajara",
+      "hospitalEmail": "hcg@hcg.udg.mx",
+      "emailEnviado": true,
+      "emailFechaEnvio": "2026-01-12T11:00:00.000Z",
+      "emailContenido": "INGRESO// ASEGURADO: Carlos González Ramírez NO. FOLIO: CASO_001\n\nEstimado proveedor:\n\nAgradeciendo su confirmación para la atención a nuestro asegurado notificamos ingreso.\n\nASEGURADO: Carlos González Ramírez\nNO. DE REPORTE: CASO_001\nHOSPITAL: Hospital Civil de Guadalajara\nPOLIZA: POL-2024-001234\nCONTRATANTE: Escuela Primaria Benito Juárez\nDEDUCIBLE: $00.00"
+    },
+    "actividades": [
+      {
+        "id": "ACT_001_1",
+        "casoId": "CASO_001",
+        "tipo": "CREACION",
+        "descripcion": "Caso creado desde llamada telefónica",
+        "usuario": "María López Hernández",
+        "fecha": "2026-01-12T10:30:00.000Z"
+      },
+      {
+        "id": "ACT_001_2",
+        "casoId": "CASO_001",
+        "tipo": "DOCUMENTO",
+        "descripcion": "Verificación de póliza SICAS completada",
+        "usuario": "Sistema SICAS",
+        "fecha": "2026-01-12T10:35:00.000Z",
+        "metadata": {
+          "poliza": "POL-2024-001234",
+          "estado": "VIGENTE"
+        }
+      },
+      {
+        "id": "ACT_001_3",
+        "casoId": "CASO_001",
+        "tipo": "HOSPITAL",
+        "descripcion": "Hospital asignado: Hospital Civil de Guadalajara",
+        "usuario": "María López Hernández",
+        "fecha": "2026-01-12T10:45:00.000Z"
+      },
+      {
+        "id": "ACT_001_4",
+        "casoId": "CASO_001",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación de ingreso enviada al hospital",
+        "usuario": "Sistema",
+        "fecha": "2026-01-12T11:00:00.000Z",
+        "metadata": {
+          "email": "hcg@hcg.udg.mx"
+        }
+      }
+    ],
+    "notas": [
+      {
+        "id": "NOTA_001_1",
+        "casoId": "CASO_001",
+        "contenido": "Familiar confirma que el menor tiene antecedentes de esguince en el mismo tobillo hace 2 años. Recomendar radiografía para descartar fisura.",
+        "usuario": "María López Hernández",
+        "fecha": "2026-01-12T11:30:00.000Z"
+      },
+      {
+        "id": "NOTA_001_2",
+        "casoId": "CASO_001",
+        "contenido": "Hospital confirma recepción del asegurado. Pendiente diagnóstico de imagenología.",
+        "usuario": "Roberto Sánchez",
+        "fecha": "2026-01-12T14:00:00.000Z"
+      }
+    ],
+    "documentos": [
+      {
+        "id": "DOC_001_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS POL-2024-001234",
+        "url": "/docs/sicas_verification_001.pdf",
+        "fechaSubida": "2026-01-12T10:35:00.000Z",
+        "subidoPor": "Sistema SICAS"
+      },
+      {
+        "id": "DOC_001_2",
+        "tipo": "EMAIL_HOSPITAL",
+        "nombre": "Email Hospital Civil GDL",
+        "url": "/docs/email_hospital_001.pdf",
+        "fechaSubida": "2026-01-12T11:00:00.000Z",
+        "subidoPor": "Sistema"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_002",
+    "numeroAutorizacion": "TH-DEF456",
+    "numeroSiniestro": "SIN-2026-002",
+    "createdAt": "2026-01-12T09:15:00.000Z",
+    "updatedAt": "2026-01-12T11:30:00.000Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_SAN_JOSE",
+    "poliza": "POL-2024-002345",
+    "estado": "EN_PROCESO",
+    "portalToken": "TOKEN_002",
+    "tiempoLlamada": 187,
+    "insuredToken": "INS_def456",
+    "doctorToken": "DOC_hosp002",
+    "datosReporte": {
+      "reportadoPor": "Roberto Sánchez",
+      "entidadFederativa": "GTO",
+      "municipio": "León",
+      "tipoContacto": "BENEFICIARIO",
+      "telefonoContacto": "477 123 4567"
+    },
+    "asegurado": {
+      "id": "ASG_002",
+      "nombre": "Valentina",
+      "paterno": "Morales",
+      "materno": "Díaz",
+      "sexo": "F",
+      "fechaNacimiento": "2018-08-20",
+      "edadAnios": 7,
+      "telefono": "477 987 6543",
+      "familiarResponsable": "Roberto Sánchez Morales"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-002345",
+      "codigoCliente": "CLI-567890",
+      "contratante": "Colegio Montessori León",
+      "codigoAsegurado": "ASG-002345",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "nivelEscolar": "PRIMARIA",
+      "verificadoSICAS": true
+    },
+    "datosSiniestro": {
+      "fechaAccidente": "2026-01-12",
+      "horaAccidente": "08:45",
+      "descripcion": "La menor presentó reacción alérgica después del desayuno escolar. Presenta ronchas en brazos y cara.",
+      "tipoLesion": "OTRO"
+    },
+    "datosSeguimiento": {
+      "tipoAtencion": "URGENCIAS",
+      "cie10Codes": [
+        {
+          "codigo": "T78.4",
+          "descripcion": "Alergia no especificada"
+        }
+      ],
+      "cptCodes": [
+        "99283"
+      ]
+    },
+    "actividades": [
+      {
+        "id": "ACT_002_1",
+        "casoId": "CASO_002",
+        "tipo": "CREACION",
+        "descripcion": "Caso creado por familiar del asegurado",
+        "usuario": "Roberto Sánchez",
+        "fecha": "2026-01-12T09:15:00.000Z"
+      },
+      {
+        "id": "ACT_002_2",
+        "casoId": "CASO_002",
+        "tipo": "ACTUALIZACION",
+        "descripcion": "Estado actualizado a EN_PROCESO",
+        "usuario": "Sistema",
+        "fecha": "2026-01-12T10:00:00.000Z"
+      }
+    ],
+    "notas": [
+      {
+        "id": "NOTA_002_1",
+        "casoId": "CASO_002",
+        "contenido": "Padre indica que la menor tiene alergias conocidas a nueces. Verificar con la escuela el menú del desayuno.",
+        "usuario": "Roberto Sánchez",
+        "fecha": "2026-01-12T09:30:00.000Z"
+      }
+    ],
+    "documentos": [
+      {
+        "id": "DOC_002_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS POL-2024-002345",
+        "url": "/docs/sicas_verification_002.pdf",
+        "fechaSubida": "2026-01-12T09:20:00.000Z",
+        "subidoPor": "Sistema SICAS"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_003",
+    "numeroAutorizacion": "TH-GHI789",
+    "numeroSiniestro": "SIN-2026-003",
+    "createdAt": "2026-01-11T14:20:00.000Z",
+    "updatedAt": "2026-01-13T09:00:00.000Z",
+    "operadorId": "U2",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_ARANDA",
+    "poliza": "POL-2024-003456",
+    "estado": "PAGOS",
+    "portalToken": "TOKEN_003",
+    "insuredToken": "INS_ghi789",
+    "doctorToken": "DOC_hosp003",
+    "tiempoLlamada": 312,
+    "datosReporte": {
+      "reportadoPor": "Dr. Fernando Méndez",
+      "entidadFederativa": "GTO",
+      "municipio": "Celaya",
+      "tipoContacto": "HOSPITAL",
+      "telefonoContacto": "461 234 5678"
+    },
+    "asegurado": {
+      "id": "ASG_003",
+      "nombre": "Rafael Alejandro",
+      "paterno": "Soriano",
+      "materno": "García",
+      "sexo": "M",
+      "fechaNacimiento": "2012-03-15",
+      "edadAnios": 13,
+      "telefono": "461 876 5432",
+      "familiarResponsable": "Patricia García López"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-003456",
+      "codigoCliente": "CLI-678901",
+      "contratante": "Instituto Tecnológico de Celaya",
+      "codigoAsegurado": "ASG-003456",
+      "tipoPoliza": "ESCUELA_PUBLICA",
+      "nivelEscolar": "SECUNDARIA",
+      "verificadoSICAS": true
+    },
+    "datosSiniestro": {
+      "fechaAccidente": "2026-01-11",
+      "horaAccidente": "13:30",
+      "descripcion": "Fractura de antebrazo izquierdo durante clase de educación física. El estudiante cayó mientras realizaba ejercicios en las barras.",
+      "tipoLesion": "FRACTURA_FISURA"
+    },
+    "datosSeguimiento": {
+      "medicoTratante": "Dr. Fernando Méndez",
+      "habitacion": "204",
+      "tipoAtencion": "HOSPITALIZACION",
+      "cie10Codes": [
+        {
+          "codigo": "S52.5",
+          "descripcion": "Fractura del extremo distal del radio"
+        },
+        {
+          "codigo": "S52.6",
+          "descripcion": "Fractura del extremo distal del cúbito"
+        }
+      ],
+      "cptCodes": [
+        "25600",
+        "99223"
+      ]
+    },
+    "actividades": [
+      {
+        "id": "ACT_003_1",
+        "casoId": "CASO_003",
+        "tipo": "CREACION",
+        "descripcion": "Caso creado desde hospital",
+        "usuario": "Dr. Fernando Méndez",
+        "fecha": "2026-01-11T14:20:00.000Z"
+      },
+      {
+        "id": "ACT_003_2",
+        "casoId": "CASO_003",
+        "tipo": "HOSPITAL",
+        "descripcion": "Paciente ingresado a hospitalización, habitación 204",
+        "usuario": "Dr. Fernando Méndez",
+        "fecha": "2026-01-11T16:00:00.000Z"
+      },
+      {
+        "id": "ACT_003_3",
+        "casoId": "CASO_003",
+        "tipo": "DICTAMEN",
+        "descripcion": "Dictamen médico generado y enviado",
+        "usuario": "Dra. Ana Martínez",
+        "fecha": "2026-01-12T09:00:00.000Z"
+      }
+    ],
+    "notas": [
+      {
+        "id": "NOTA_003_1",
+        "casoId": "CASO_003",
+        "contenido": "Paciente programado para cirugía de reducción cerrada mañana 8:00 AM. Requiere autorización de procedimiento quirúrgico.",
+        "usuario": "Dr. Fernando Méndez",
+        "fecha": "2026-01-11T18:00:00.000Z"
+      },
+      {
+        "id": "NOTA_003_2",
+        "casoId": "CASO_003",
+        "contenido": "Autorización de cirugía aprobada. CPT 25600 - Reducción cerrada de fractura distal de radio.",
+        "usuario": "Dra. Ana Martínez",
+        "fecha": "2026-01-12T08:30:00.000Z"
+      }
+    ],
+    "documentos": [
+      {
+        "id": "DOC_003_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS POL-2024-003456",
+        "url": "/docs/sicas_verification_003.pdf",
+        "fechaSubida": "2026-01-11T14:30:00.000Z",
+        "subidoPor": "Sistema SICAS"
+      },
+      {
+        "id": "DOC_003_2",
+        "tipo": "DICTAMEN",
+        "nombre": "Dictamen Médico CASO_003",
+        "url": "/docs/dictamen_003.pdf",
+        "fechaSubida": "2026-01-12T09:00:00.000Z",
+        "subidoPor": "Dra. Ana Martínez"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_004",
+    "numeroAutorizacion": "TH-JKL012",
+    "numeroSiniestro": "SIN-2026-004",
+    "createdAt": "2026-01-11T11:00:00.000Z",
+    "updatedAt": "2026-01-11T16:30:00.000Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_CENTRAL",
+    "poliza": "POL-2024-004567",
+    "estado": "PARA_DICTAMEN",
+    "portalToken": "TOKEN_004",
+    "insuredToken": "INS_jkl012",
+    "doctorToken": "DOC_hosp004",
+    "datosReporte": {
+      "reportadoPor": "Alma Elisa Pérez",
+      "entidadFederativa": "GTO",
+      "municipio": "Irapuato",
+      "tipoContacto": "BENEFICIARIO",
+      "telefonoContacto": "462 345 6789"
+    },
+    "asegurado": {
+      "id": "ASG_004",
+      "nombre": "Sofía",
+      "paterno": "Hernández",
+      "materno": "Ruiz",
+      "sexo": "F",
+      "fechaNacimiento": "2020-11-08",
+      "edadAnios": 5,
+      "telefono": "462 765 4321",
+      "familiarResponsable": "Alma Elisa Pérez"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-004567",
+      "codigoCliente": "CLI-789012",
+      "contratante": "Jardín de Niños Arcoíris",
+      "codigoAsegurado": "ASG-004567",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "nivelEscolar": "PREESCOLAR",
+      "verificadoSICAS": true
+    },
+    "datosSiniestro": {
+      "fechaAccidente": "2026-01-11",
+      "horaAccidente": "10:30",
+      "descripcion": "La menor se golpeó la cabeza al caer de un columpio. Presenta contusión en la frente sin pérdida de conocimiento.",
+      "tipoLesion": "CONTUSION_GOLGE"
+    },
+    "datosSeguimiento": {
+      "tipoAtencion": "URGENCIAS",
+      "cie10Codes": [
+        {
+          "codigo": "S00.0",
+          "descripcion": "Traumatismo superficial del cuero cabelludo"
+        }
+      ],
+      "cptCodes": [
+        "99282"
+      ]
+    },
+    "actividades": [
+      {
+        "id": "ACT_004_1",
+        "casoId": "CASO_004",
+        "tipo": "CREACION",
+        "descripcion": "Caso creado por familiar",
+        "usuario": "Alma Elisa Pérez",
+        "fecha": "2026-01-11T11:00:00.000Z"
+      },
+      {
+        "id": "ACT_004_2",
+        "casoId": "CASO_004",
+        "tipo": "ACTUALIZACION",
+        "descripcion": "Pendiente dictamen médico",
+        "usuario": "Sistema",
+        "fecha": "2026-01-11T16:30:00.000Z"
+      }
+    ],
+    "notas": [
+      {
+        "id": "NOTA_004_1",
+        "casoId": "CASO_004",
+        "contenido": "La madre reporta que la menor no perdió el conocimiento y se encuentra estable. Observación por 24 horas recomendada.",
+        "usuario": "Alma Elisa Pérez",
+        "fecha": "2026-01-11T11:30:00.000Z"
+      }
+    ],
+    "documentos": [
+      {
+        "id": "DOC_004_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS POL-2024-004567",
+        "url": "/docs/sicas_verification_004.pdf",
+        "fechaSubida": "2026-01-11T11:10:00.000Z",
+        "subidoPor": "Sistema SICAS"
+      },
+      {
+        "id": "DOC_004_2",
+        "tipo": "INFORME_MEDICO",
+        "nombre": "Informe Médico CASO_004",
+        "url": "/docs/informe_004.pdf",
+        "fechaSubida": "2026-01-13T10:00:00.000Z",
+        "subidoPor": "Portal Autoservicio"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_010",
+    "numeroAutorizacion": "TH-XYZ789",
+    "numeroSiniestro": "SIN-2026-010",
+    "createdAt": "2026-01-05T10:00:00.000Z",
+    "updatedAt": "2026-01-13T11:00:00.000Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_SAN_JOSE",
+    "poliza": "POL-2024-009999",
+    "estado": "POR_AUDITAR",
+    "portalToken": "TOKEN_010",
+    "insuredToken": "INS_xyz789",
+    "doctorToken": "DOC_hosp010",
+    "asegurado": {
+      "id": "ASG_010",
+      "nombre": "Mateo",
+      "paterno": "López",
+      "materno": "García",
+      "sexo": "M",
+      "fechaNacimiento": "2010-01-01",
+      "edadAnios": 16,
+      "familiarResponsable": "Juan López"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-009999",
+      "codigoCliente": "CLI-999999",
+      "contratante": "Colegio Alemán",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "verificadoSICAS": true
+    },
+    "documentos": [
+      {
+        "id": "DOC_010_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS",
+        "url": "/docs/sicas_010.pdf",
+        "fechaSubida": "2026-01-05T10:10:00.000Z",
+        "subidoPor": "Sistema"
+      },
+      {
+        "id": "DOC_010_2",
+        "tipo": "IDENTIFICACION",
+        "nombre": "INE Padre",
+        "url": "/docs/ine_010.pdf",
+        "fechaSubida": "2026-01-05T10:15:00.000Z",
+        "subidoPor": "Portal"
+      },
+      {
+        "id": "DOC_010_3",
+        "tipo": "DICTAMEN",
+        "nombre": "Carta Dictamen",
+        "url": "/docs/dictamen_010.pdf",
+        "fechaSubida": "2026-01-06T09:00:00.000Z",
+        "subidoPor": "Área Médica"
+      },
+      {
+        "id": "DOC_010_4",
+        "tipo": "FACTURA_PDF",
+        "nombre": "Factura Hospital",
+        "url": "/docs/factura_010.pdf",
+        "fechaSubida": "2026-01-13T10:30:00.000Z",
+        "subidoPor": "Hospital"
+      },
+      {
+        "id": "DOC_010_5",
+        "tipo": "DESGLOSE_GASTOS",
+        "nombre": "Desglose de Gastos",
+        "url": "/docs/desglose_010.pdf",
+        "fechaSubida": "2026-01-13T10:30:00.000Z",
+        "subidoPor": "Hospital"
+      },
+      {
+        "id": "DOC_010_6",
+        "tipo": "FACTURA_XML",
+        "nombre": "Factura XML Mateo",
+        "url": "/docs/factura_010.xml",
+        "fechaSubida": "2026-01-13T10:35:00.000Z",
+        "subidoPor": "Hospital"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_011",
+    "numeroAutorizacion": "TH-MED111",
+    "numeroSiniestro": "SIN-2026-011",
+    "createdAt": "2026-01-13T08:00:00.000Z",
+    "updatedAt": "2026-01-13T09:30:00.000Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_ECHAURRI",
+    "poliza": "POL-2024-011111",
+    "estado": "PARA_DICTAMEN",
+    "portalToken": "TOKEN_011",
+    "insuredToken": "INS_med111",
+    "doctorToken": "DOC_hosp011",
+    "asegurado": {
+      "id": "ASG_011",
+      "nombre": "Ximena",
+      "paterno": "Rivas",
+      "materno": "Sosa",
+      "sexo": "F",
+      "fechaNacimiento": "2012-06-20",
+      "edadAnios": 13,
+      "familiarResponsable": "Lucía Sosa"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-011111",
+      "codigoCliente": "CLI-111111",
+      "contratante": "Colegio de Occidente",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "verificadoSICAS": true
+    },
+    "documentos": [
+      {
+        "id": "DOC_011_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS",
+        "url": "#",
+        "fechaSubida": "2026-01-13T08:10:00.000Z",
+        "subidoPor": "Sistema"
+      },
+      {
+        "id": "DOC_011_2",
+        "tipo": "INFORME_MEDICO",
+        "nombre": "Informe Médico Ximena",
+        "url": "#",
+        "fechaSubida": "2026-01-13T09:20:00.000Z",
+        "subidoPor": "Portal"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_012",
+    "numeroAutorizacion": "TH-MED222",
+    "numeroSiniestro": "SIN-2026-012",
+    "createdAt": "2026-01-13T07:30:00.000Z",
+    "updatedAt": "2026-01-13T10:00:00.000Z",
+    "operadorId": "U2",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_SAN_JOSE",
+    "poliza": "POL-2024-022222",
+    "estado": "PARA_DICTAMEN",
+    "portalToken": "TOKEN_012",
+    "insuredToken": "INS_med222",
+    "doctorToken": "DOC_hosp012",
+    "asegurado": {
+      "id": "ASG_012",
+      "nombre": "Sebastián",
+      "paterno": "Torres",
+      "materno": "Vaca",
+      "sexo": "M",
+      "fechaNacimiento": "2014-11-15",
+      "edadAnios": 11,
+      "familiarResponsable": "Hugo Torres"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-022222",
+      "codigoCliente": "CLI-222222",
+      "contratante": "Instituto Bilingüe",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "verificadoSICAS": true
+    },
+    "documentos": [
+      {
+        "id": "DOC_012_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS",
+        "url": "#",
+        "fechaSubida": "2026-01-13T07:40:00.000Z",
+        "subidoPor": "Sistema"
+      },
+      {
+        "id": "DOC_012_2",
+        "tipo": "INFORME_MEDICO",
+        "nombre": "Reporte Clínico Sebastián",
+        "url": "#",
+        "fechaSubida": "2026-01-13T09:50:00.000Z",
+        "subidoPor": "Portal"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_013",
+    "numeroAutorizacion": "TH-PAG333",
+    "numeroSiniestro": "SIN-2026-013",
+    "createdAt": "2026-01-04T12:00:00.000Z",
+    "updatedAt": "2026-01-13T11:30:00.000Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_ARANDA",
+    "poliza": "POL-2024-033333",
+    "estado": "POR_AUDITAR",
+    "portalToken": "TOKEN_013",
+    "insuredToken": "INS_pag333",
+    "doctorToken": "DOC_hosp013",
+    "asegurado": {
+      "id": "ASG_013",
+      "nombre": "Regina",
+      "paterno": "Méndez",
+      "materno": "Luna",
+      "sexo": "F",
+      "fechaNacimiento": "2016-03-30",
+      "edadAnios": 9,
+      "familiarResponsable": "Sofía Luna"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-033333",
+      "codigoCliente": "CLI-333333",
+      "contratante": "Primaria Benito Juárez",
+      "tipoPoliza": "ESCUELA_PUBLICA",
+      "verificadoSICAS": true
+    },
+    "documentos": [
+      {
+        "id": "DOC_013_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Soporte Póliza",
+        "url": "#",
+        "fechaSubida": "2026-01-04T12:10:00.000Z",
+        "subidoPor": "Sistema"
+      },
+      {
+        "id": "DOC_013_1b",
+        "tipo": "IDENTIFICACION",
+        "nombre": "INE Regina",
+        "url": "#",
+        "fechaSubida": "2026-01-04T12:15:00.000Z",
+        "subidoPor": "Portal"
+      },
+      {
+        "id": "DOC_013_1c",
+        "tipo": "DESGLOSE_GASTOS",
+        "nombre": "Desglose Regina",
+        "url": "#",
+        "fechaSubida": "2026-01-13T11:10:00.000Z",
+        "subidoPor": "Hospital"
+      },
+      {
+        "id": "DOC_013_2",
+        "tipo": "DICTAMEN",
+        "nombre": "Dictamen Regina",
+        "url": "#",
+        "fechaSubida": "2026-01-05T10:00:00.000Z",
+        "subidoPor": "Médico"
+      },
+      {
+        "id": "DOC_013_3",
+        "tipo": "FACTURA_PDF",
+        "nombre": "Factura PDF Regina",
+        "url": "#",
+        "fechaSubida": "2026-01-13T11:15:00.000Z",
+        "subidoPor": "Hospital"
+      },
+      {
+        "id": "DOC_013_4",
+        "tipo": "FACTURA_XML",
+        "nombre": "Factura XML Regina",
+        "url": "#",
+        "fechaSubida": "2026-01-13T11:15:00.000Z",
+        "subidoPor": "Hospital"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_014",
+    "numeroAutorizacion": "TH-PAG444",
+    "numeroSiniestro": "SIN-2026-014",
+    "createdAt": "2026-01-03T09:00:00.000Z",
+    "updatedAt": "2026-01-13T11:45:00.000Z",
+    "operadorId": "U2",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HSP_CENTRAL",
+    "poliza": "POL-2024-044444",
+    "estado": "POR_AUDITAR",
+    "portalToken": "TOKEN_014",
+    "insuredToken": "INS_pag444",
+    "doctorToken": "DOC_hosp014",
+    "asegurado": {
+      "id": "ASG_014",
+      "nombre": "Santiago",
+      "paterno": "Gómez",
+      "materno": "Pérez",
+      "sexo": "M",
+      "fechaNacimiento": "2011-01-10",
+      "edadAnios": 15,
+      "familiarResponsable": "Pedro Gómez"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-044444",
+      "codigoCliente": "CLI-444444",
+      "contratante": "Secundaria Técnica 1",
+      "tipoPoliza": "ESCUELA_PUBLICA",
+      "verificadoSICAS": true
+    },
+    "documentos": [
+      {
+        "id": "DOC_014_1",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS",
+        "url": "#",
+        "fechaSubida": "2026-01-03T09:10:00.000Z",
+        "subidoPor": "Sistema"
+      },
+      {
+        "id": "DOC_014_2",
+        "tipo": "IDENTIFICACION",
+        "nombre": "INE Santiago",
+        "url": "#",
+        "fechaSubida": "2026-01-03T09:30:00.000Z",
+        "subidoPor": "Portal"
+      },
+      {
+        "id": "DOC_014_3",
+        "tipo": "DICTAMEN",
+        "nombre": "Dictamen Autorizado",
+        "url": "#",
+        "fechaSubida": "2026-01-04T11:00:00.000Z",
+        "subidoPor": "Médico"
+      },
+      {
+        "id": "DOC_014_4",
+        "tipo": "FACTURA_PDF",
+        "nombre": "Factura Central PDF",
+        "url": "#",
+        "fechaSubida": "2026-01-13T11:40:00.000Z",
+        "subidoPor": "Hospital"
+      },
+      {
+        "id": "DOC_014_5",
+        "tipo": "DESGLOSE_GASTOS",
+        "nombre": "Desglose Central",
+        "url": "#",
+        "fechaSubida": "2026-01-13T11:40:00.000Z",
+        "subidoPor": "Hospital"
+      },
+      {
+        "id": "DOC_014_6",
+        "tipo": "FACTURA_XML",
+        "nombre": "Factura XML Santiago",
+        "url": "#",
+        "fechaSubida": "2026-01-13T11:42:00.000Z",
+        "subidoPor": "Hospital"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_1768330222785",
+    "numeroAutorizacion": "TH-DZ2N73",
+    "numeroSiniestro": "SIN-1768330222977",
+    "createdAt": "2026-01-13T18:50:22.785Z",
+    "updatedAt": "2026-01-13T18:51:46.123Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HOSP_001",
+    "poliza": "GM-99-008877",
+    "estado": "ENVIADO_HOSPITAL",
+    "insuredToken": "INS_38pzii44",
+    "doctorToken": "DOC_zagllyrf",
+    "tiempoLlamada": 100,
+    "datosReporte": {
+      "reportadoPor": "Roberto Valdés",
+      "tipoContacto": "ASEGURADO",
+      "telefonoContacto": "449 555 0199",
+      "emailContacto": "r.valdes@empresa.com",
+      "entidadFederativa": "AGS",
+      "municipio": "Jesús María",
+      "hospitalId": "HOSP_002",
+      "fechaReporte": "2026-01-13",
+      "horaReporte": "12:46",
+      "observaciones": "Dolor abdominal agudo, posible apendicitis."
+    },
+    "asegurado": {
+      "nombre": "Ana Sofía",
+      "paterno": "Rodríguez",
+      "materno": "Pérez",
+      "sexo": "F",
+      "fechaNacimiento": "1995-08-22",
+      "edad": 28,
+      "curp": "ROPA950822MDFRRN05",
+      "telefono": "449 111 2233",
+      "email": "ana.sofia@gmail.com",
+      "direccion": "Fracc. Campestre, Calle Roble 123",
+      "codigoPostal": "20110"
+    },
+    "datosPoliza": {
+      "poliza": "GM-99-008877",
+      "codigoCliente": "CLI-8572",
+      "contratante": "Instituto Educativo Demo",
+      "codigoAsegurado": "ASG-6440",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "vigenciaInicio": "2024-01-01",
+      "vigenciaFin": "2024-12-31",
+      "sumaAsegurada": 2000000,
+      "nivelEscolar": "SECUNDARIA",
+      "verificadoSICAS": true,
+      "verificacionSICAS": {
+        "verificado": true,
+        "fechaVerificacion": "2026-01-13T18:49:26.313Z",
+        "datosCompletos": {
+          "poliza": "GM-99-008877",
+          "estado": "VIGENTE",
+          "compania": "THONA SEGUROS",
+          "tipoPoliza": "ESCUELA_PRIVADA",
+          "contratante": {
+            "codigo": "CLI-8572",
+            "nombre": "Instituto Educativo Demo",
+            "rfc": "IED990101ABC"
+          },
+          "asegurado": {
+            "codigo": "ASG-6440",
+            "nombre": "Asegurado Demo",
+            "fechaNacimiento": "2012-06-15",
+            "parentesco": "TITULAR"
+          },
+          "coberturas": [
+            {
+              "tipo": "GASTOS MEDICOS POR ACCIDENTE",
+              "sumaAsegurada": 50000,
+              "deducible": 0
+            },
+            {
+              "tipo": "PERDIDAS ORGANICAS POR ACCIDENTE ESCOLAR",
+              "sumaAsegurada": 100000,
+              "deducible": 0
+            }
+          ],
+          "clausulas": [
+            {
+              "codigo": "A001",
+              "tipo": "ENDOSO DE HOSPITALES",
+              "descripcion": "Red de hospitales autorizados",
+              "vigencia": "31/12/2026"
+            }
+          ],
+          "vigencia": {
+            "inicio": "2026-01-01",
+            "fin": "2026-12-31"
+          },
+          "datosEscolares": {
+            "subgrupo": "AP ACADEMICA",
+            "planPagos": "ANUAL",
+            "categoria": "ALUMNOS, DOCE, ADMIN",
+            "descripcion": "Cobertura escolar completa",
+            "nombreEscuela": "Instituto Educativo Demo",
+            "nivel": "SECUNDARIA",
+            "grado": "1",
+            "grupo": "A"
+          },
+          "primaTotal": 2000,
+          "moneda": "MXN",
+          "fechaEmision": "2026-01-01",
+          "verificadoEn": "2026-01-13T18:49:26.313Z"
+        },
+        "pdfUrl": "/api/sicas/pdf?poliza=GM-99-008877&verified=true"
+      }
+    },
+    "datosSiniestro": {
+      "fechaAccidente": "2026-01-13",
+      "horaAccidente": "08:15",
+      "lugarAccidente": "Oficina",
+      "tipoLesion": "CONTUSION_GOLPE",
+      "descripcion": "La asegurada comenzó con dolor abdominal intenso mientras trabajaba. No hubo golpe traumático.",
+      "parteCuerpoAfectada": "Abdomen",
+      "causaAccidente": "Enfermedad aguda",
+      "testigos": "Compañeros de oficina"
+    },
+    "datosSeguimiento": {
+      "tipoAtencion": "URGENCIAS",
+      "medicoTratante": "N/A",
+      "cie10Codes": [
+        {
+          "codigo": "R10.0",
+          "descripcion": "Abdomen agudo"
+        }
+      ],
+      "cptCodes": [
+        "99284 - Atención en el servicio de urgencias (moderada complejidad)"
+      ]
+    },
+    "hospitalEmail": {
+      "hospitalId": "HOSP_001",
+      "hospitalNombre": "Hospital MAC Aguascalientes",
+      "hospitalEmail": "ana.sofia@gmail.com",
+      "emailEnviado": true,
+      "emailContenido": "Hola Ana Sofía,\n\nHemos registrado tu ingreso en Hospital MAC Aguascalientes.\n\nTU NÚMERO DE REPORcTE ES: CASO_1768330222785\n\n--- TU PORTAL DE ATENCIÓN ---\nDesde este portal podrás descargar tu Aviso de Accidente y subir tu identificación oficial (INE) para agilizar tu trámite:\nhttp://localhost:3000/portal/INS_38pzii44\n\nRecuerda que estamos disponibles 24/7 para cualquier duda sobre tu cobertura.\n\nAtentamente,\nEHealth Platform\nTu Administradora de Salud",
+      "emailFechaEnvio": "2026-01-13T18:51:27.495Z"
+    },
+    "actividades": [
+      {
+        "id": "ACT_1768330222785_1",
+        "casoId": "CASO_1768330222785",
+        "tipo": "CREACION",
+        "descripcion": "Caso creado desde Cabina",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T18:50:22.785Z"
+      },
+      {
+        "id": "ACT_1768330222785_2",
+        "casoId": "CASO_1768330222785",
+        "tipo": "DOCUMENTO",
+        "descripcion": "Verificación SICAS completada - Póliza GM-99-008877",
+        "usuario": "Sistema SICAS",
+        "fecha": "2026-01-13T18:50:22.785Z"
+      },
+      {
+        "id": "ACT_EMAIL_1768330287495",
+        "casoId": "CASO_1768330222785",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación enviada al hospital: Hospital MAC Aguascalientes",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T18:51:27.495Z"
+      },
+      {
+        "id": "ACT_EMAIL_1768330306044",
+        "casoId": "CASO_1768330222785",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación enviada al asegurado",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T18:51:46.044Z"
+      }
+    ],
+    "notas": [],
+    "documentos": [
+      {
+        "id": "DOC_1768330222785_SICAS",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS GM-99-008877",
+        "url": "/api/sicas/pdf?poliza=GM-99-008877&verified=true",
+        "fechaSubida": "2026-01-13T18:50:22.785Z",
+        "subidoPor": "Sistema SICAS"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_1768331788972",
+    "numeroAutorizacion": "TH-CCEKDF",
+    "numeroSiniestro": "SIN-1768331789434",
+    "createdAt": "2026-01-13T19:16:28.972Z",
+    "updatedAt": "2026-01-13T19:17:33.375Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HOSP_001",
+    "poliza": "GM-99-008877",
+    "estado": "ENVIADO_HOSPITAL",
+    "insuredToken": "INS_ws0wb0dk",
+    "doctorToken": "DOC_5pmsr7qw",
+    "tiempoLlamada": 311,
+    "datosReporte": {
+      "reportadoPor": "Roberto Valdés",
+      "tipoContacto": "ASEGURADO",
+      "telefonoContacto": "449 555 0199",
+      "emailContacto": "r.valdes@empresa.com",
+      "entidadFederativa": "AGS",
+      "municipio": "Jesús María",
+      "hospitalId": "HOSP_002",
+      "fechaReporte": "2026-01-13",
+      "horaReporte": "12:46",
+      "observaciones": "Dolor abdominal agudo, posible apendicitis."
+    },
+    "asegurado": {
+      "nombre": "Ana Sofía",
+      "paterno": "Rodríguez",
+      "materno": "Pérez",
+      "sexo": "F",
+      "fechaNacimiento": "1995-08-22",
+      "edad": 28,
+      "curp": "ROPA950822MDFRRN05",
+      "telefono": "449 111 2233",
+      "email": "ana.sofia@gmail.com",
+      "direccion": "Fracc. Campestre, Calle Roble 123",
+      "codigoPostal": "20110"
+    },
+    "datosPoliza": {
+      "poliza": "GM-99-008877",
+      "codigoCliente": "CLI-7485",
+      "contratante": "Instituto Educativo Demo",
+      "codigoAsegurado": "ASG-6893",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "vigenciaInicio": "2024-01-01",
+      "vigenciaFin": "2024-12-31",
+      "sumaAsegurada": 2000000,
+      "nivelEscolar": "SECUNDARIA",
+      "verificadoSICAS": true,
+      "verificacionSICAS": {
+        "verificado": true,
+        "fechaVerificacion": "2026-01-13T19:11:52.020Z",
+        "datosCompletos": {
+          "poliza": "GM-99-008877",
+          "estado": "VIGENTE",
+          "compania": "THONA SEGUROS",
+          "tipoPoliza": "ESCUELA_PRIVADA",
+          "contratante": {
+            "codigo": "CLI-7485",
+            "nombre": "Instituto Educativo Demo",
+            "rfc": "IED990101ABC"
+          },
+          "asegurado": {
+            "codigo": "ASG-6893",
+            "nombre": "Asegurado Demo",
+            "fechaNacimiento": "2012-06-15",
+            "parentesco": "TITULAR"
+          },
+          "coberturas": [
+            {
+              "tipo": "GASTOS MEDICOS POR ACCIDENTE",
+              "sumaAsegurada": 50000,
+              "deducible": 0
+            },
+            {
+              "tipo": "PERDIDAS ORGANICAS POR ACCIDENTE ESCOLAR",
+              "sumaAsegurada": 100000,
+              "deducible": 0
+            }
+          ],
+          "clausulas": [
+            {
+              "codigo": "A001",
+              "tipo": "ENDOSO DE HOSPITALES",
+              "descripcion": "Red de hospitales autorizados",
+              "vigencia": "31/12/2026"
+            }
+          ],
+          "vigencia": {
+            "inicio": "2026-01-01",
+            "fin": "2026-12-31"
+          },
+          "datosEscolares": {
+            "subgrupo": "AP ACADEMICA",
+            "planPagos": "ANUAL",
+            "categoria": "ALUMNOS, DOCE, ADMIN",
+            "descripcion": "Cobertura escolar completa",
+            "nombreEscuela": "Instituto Educativo Demo",
+            "nivel": "SECUNDARIA",
+            "grado": "1",
+            "grupo": "A"
+          },
+          "primaTotal": 2000,
+          "moneda": "MXN",
+          "fechaEmision": "2026-01-01",
+          "verificadoEn": "2026-01-13T19:11:52.020Z"
+        },
+        "pdfUrl": "/api/sicas/pdf?poliza=GM-99-008877&verified=true"
+      }
+    },
+    "datosSiniestro": {
+      "fechaAccidente": "2026-01-13",
+      "horaAccidente": "08:15",
+      "lugarAccidente": "Oficina",
+      "tipoLesion": "INTOXICACION",
+      "descripcion": "La asegurada comenzó con dolor abdominal intenso mientras trabajaba. No hubo golpe traumático.",
+      "parteCuerpoAfectada": "Abdomen",
+      "causaAccidente": "Enfermedad aguda",
+      "testigos": "Compañeros de oficina"
+    },
+    "datosSeguimiento": {
+      "tipoAtencion": "URGENCIAS",
+      "medicoTratante": "N/A",
+      "cie10Codes": [
+        {
+          "codigo": "R10.0",
+          "descripcion": "Abdomen agudo"
+        }
+      ],
+      "cptCodes": [
+        "99284 - Atención en el servicio de urgencias (moderada complejidad)"
+      ]
+    },
+    "hospitalEmail": {
+      "hospitalId": "HOSP_001",
+      "hospitalNombre": "Hospital MAC Aguascalientes",
+      "hospitalEmail": "ana.sofia@gmail.com",
+      "emailEnviado": true,
+      "emailContenido": "Hola Ana Sofía,\n\nHemos registrado tu ingreso en Hospital MAC Aguascalientes.\n\nTU NÚMERO DE REPORTE ES: CASO_1768331788972\n\n--- TU PORTAL DE ATENCIÓN ---\nDesde este portal podrás descargar tu Aviso de Accidente y subir tu identificación oficial (INE) para agilizar tu trámite:\nhttp://localhost:3000/portal/INS_ws0wb0dk\n\nRecuerda que estamos disponibles 24/7 para cualquier duda sobre tu cobertura.\n\nAtentamente,\nEHealth Platform\nTu Administradora de Salud",
+      "emailFechaEnvio": "2026-01-13T19:17:18.596Z"
+    },
+    "actividades": [
+      {
+        "id": "ACT_1768331788972_1",
+        "casoId": "CASO_1768331788972",
+        "tipo": "CREACION",
+        "descripcion": "Caso creado desde Cabina",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T19:16:28.972Z"
+      },
+      {
+        "id": "ACT_1768331788972_2",
+        "casoId": "CASO_1768331788972",
+        "tipo": "DOCUMENTO",
+        "descripcion": "Verificación SICAS completada - Póliza GM-99-008877",
+        "usuario": "Sistema SICAS",
+        "fecha": "2026-01-13T19:16:28.972Z"
+      },
+      {
+        "id": "ACT_EMAIL_1768331838596",
+        "casoId": "CASO_1768331788972",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación enviada al hospital: Hospital MAC Aguascalientes",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T19:17:18.596Z"
+      },
+      {
+        "id": "ACT_EMAIL_1768331853336",
+        "casoId": "CASO_1768331788972",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación enviada al asegurado",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T19:17:33.336Z"
+      }
+    ],
+    "notas": [],
+    "documentos": [
+      {
+        "id": "DOC_1768331788972_SICAS",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS GM-99-008877",
+        "url": "/api/sicas/pdf?poliza=GM-99-008877&verified=true",
+        "fechaSubida": "2026-01-13T19:16:28.972Z",
+        "subidoPor": "Sistema SICAS"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_1768332400153",
+    "numeroAutorizacion": "TH-UNZ9MU",
+    "numeroSiniestro": "SIN-1768332400200",
+    "createdAt": "2026-01-13T19:26:40.153Z",
+    "updatedAt": "2026-01-13T19:28:16.319Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HOSP_002",
+    "poliza": "GM-99-008877",
+    "estado": "ENVIADO_HOSPITAL",
+    "insuredToken": "INS_2j570q71",
+    "doctorToken": "DOC_mddvuofl",
+    "tiempoLlamada": 28,
+    "datosReporte": {
+      "reportadoPor": "Roberto Valdés",
+      "tipoContacto": "ASEGURADO",
+      "telefonoContacto": "449 555 0199",
+      "emailContacto": "r.valdes@empresa.com",
+      "entidadFederativa": "AGS",
+      "municipio": "Jesús María",
+      "hospitalId": "HOSP_002",
+      "fechaReporte": "2026-01-13",
+      "horaReporte": "12:46",
+      "observaciones": "Dolor abdominal agudo, posible apendicitis."
+    },
+    "asegurado": {
+      "nombre": "Ana Sofía",
+      "paterno": "Rodríguez",
+      "materno": "Pérez",
+      "sexo": "F",
+      "fechaNacimiento": "1995-08-22",
+      "edad": 28,
+      "curp": "ROPA950822MDFRRN05",
+      "telefono": "449 111 2233",
+      "email": "ana.sofia@gmail.com",
+      "direccion": "Fracc. Campestre, Calle Roble 123",
+      "codigoPostal": "20110"
+    },
+    "datosPoliza": {
+      "poliza": "GM-99-008877",
+      "codigoCliente": "CLI-506",
+      "contratante": "Instituto Educativo Demo",
+      "codigoAsegurado": "ASG-9454",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "vigenciaInicio": "2024-01-01",
+      "vigenciaFin": "2024-12-31",
+      "sumaAsegurada": 2000000,
+      "nivelEscolar": "SECUNDARIA",
+      "verificadoSICAS": true,
+      "verificacionSICAS": {
+        "verificado": true,
+        "fechaVerificacion": "2026-01-13T19:26:20.899Z",
+        "datosCompletos": {
+          "poliza": "GM-99-008877",
+          "estado": "VIGENTE",
+          "compania": "THONA SEGUROS",
+          "tipoPoliza": "ESCUELA_PRIVADA",
+          "contratante": {
+            "codigo": "CLI-506",
+            "nombre": "Instituto Educativo Demo",
+            "rfc": "IED990101ABC"
+          },
+          "asegurado": {
+            "codigo": "ASG-9454",
+            "nombre": "Asegurado Demo",
+            "fechaNacimiento": "2012-06-15",
+            "parentesco": "TITULAR"
+          },
+          "coberturas": [
+            {
+              "tipo": "GASTOS MEDICOS POR ACCIDENTE",
+              "sumaAsegurada": 50000,
+              "deducible": 0
+            },
+            {
+              "tipo": "PERDIDAS ORGANICAS POR ACCIDENTE ESCOLAR",
+              "sumaAsegurada": 100000,
+              "deducible": 0
+            }
+          ],
+          "clausulas": [
+            {
+              "codigo": "A001",
+              "tipo": "ENDOSO DE HOSPITALES",
+              "descripcion": "Red de hospitales autorizados",
+              "vigencia": "31/12/2026"
+            }
+          ],
+          "vigencia": {
+            "inicio": "2026-01-01",
+            "fin": "2026-12-31"
+          },
+          "datosEscolares": {
+            "subgrupo": "AP ACADEMICA",
+            "planPagos": "ANUAL",
+            "categoria": "ALUMNOS, DOCE, ADMIN",
+            "descripcion": "Cobertura escolar completa",
+            "nombreEscuela": "Instituto Educativo Demo",
+            "nivel": "SECUNDARIA",
+            "grado": "1",
+            "grupo": "A"
+          },
+          "primaTotal": 2000,
+          "moneda": "MXN",
+          "fechaEmision": "2026-01-01",
+          "verificadoEn": "2026-01-13T19:26:20.899Z"
+        },
+        "pdfUrl": "/api/sicas/pdf?poliza=GM-99-008877&verified=true"
+      }
+    },
+    "datosSiniestro": {
+      "fechaAccidente": "2026-01-13",
+      "horaAccidente": "08:15",
+      "lugarAccidente": "Oficina",
+      "tipoLesion": "INTOXICACION",
+      "descripcion": "La asegurada comenzó con dolor abdominal intenso mientras trabajaba. No hubo golpe traumático.",
+      "parteCuerpoAfectada": "Abdomen",
+      "causaAccidente": "Enfermedad aguda",
+      "testigos": "Compañeros de oficina"
+    },
+    "datosSeguimiento": {
+      "tipoAtencion": "AMBULATORIA",
+      "medicoTratante": "N/A",
+      "cie10Codes": [
+        {
+          "codigo": "R10.0",
+          "descripcion": "Abdomen agudo"
+        }
+      ],
+      "cptCodes": [
+        "99284 - Atención en el servicio de urgencias (moderada complejidad)"
+      ]
+    },
+    "hospitalEmail": {
+      "hospitalId": "HOSP_002",
+      "hospitalNombre": "Clínica Guadalupe Aguascalientes",
+      "hospitalEmail": "ana.sofia@gmail.com",
+      "emailEnviado": true,
+      "emailContenido": "Hola Ana Sofía,\n\nHemos registrado tu ingreso en Clínica Guadalupe Aguascalientes.\n\nTU NÚMERO DE REPORTE ES: CASO_1768332400153\n\n--- TU PORTAL DE ATENCIÓN ---\nDesde este portal podrás descargar tu Aviso de Accidente y subir tu identificación oficial (INE) para agilizar tu trámite:\nhttp://localhost:3000/portal/INS_2j570q71\n\nRecuerda que estamos disponibles 24/7 para cualquier duda sobre tu cobertura.\n\nAtentamente,\nEHealth Platform\nTu Administradora de Salud",
+      "emailFechaEnvio": "2026-01-13T19:27:21.561Z"
+    },
+    "actividades": [
+      {
+        "id": "ACT_1768332400153_1",
+        "casoId": "CASO_1768332400153",
+        "tipo": "CREACION",
+        "descripcion": "Caso creado desde Cabina",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T19:26:40.153Z"
+      },
+      {
+        "id": "ACT_1768332400153_2",
+        "casoId": "CASO_1768332400153",
+        "tipo": "DOCUMENTO",
+        "descripcion": "Verificación SICAS completada - Póliza GM-99-008877",
+        "usuario": "Sistema SICAS",
+        "fecha": "2026-01-13T19:26:40.153Z"
+      },
+      {
+        "id": "ACT_EMAIL_1768332441561",
+        "casoId": "CASO_1768332400153",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación enviada al hospital: Clínica Guadalupe Aguascalientes",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T19:27:21.561Z"
+      },
+      {
+        "id": "ACT_EMAIL_1768332496218",
+        "casoId": "CASO_1768332400153",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación enviada al asegurado",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-13T19:28:16.218Z"
+      }
+    ],
+    "notas": [],
+    "documentos": [
+      {
+        "id": "DOC_1768332400153_SICAS",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS GM-99-008877",
+        "url": "/api/sicas/pdf?poliza=GM-99-008877&verified=true",
+        "fechaSubida": "2026-01-13T19:26:40.153Z",
+        "subidoPor": "Sistema SICAS"
+      }
+    ],
+    "solicitudes": []
+  },
+  {
+    "id": "CASO_1768511066158",
+    "numeroAutorizacion": "TH-5BCA7T",
+    "numeroSiniestro": "SIN-1768511066463",
+    "createdAt": "2026-01-15T21:04:26.158Z",
+    "updatedAt": "2026-01-15T21:04:47.967Z",
+    "operadorId": "U1",
+    "aseguradoraId": "THONA",
+    "hospitalId": "HOSP_001",
+    "poliza": "POL-2024-001234",
+    "estado": "ENVIADO_HOSPITAL",
+    "insuredToken": "INS_y32bcawt",
+    "doctorToken": "DOC_mjl0s9da",
+    "tiempoLlamada": 57,
+    "datosReporte": {
+      "reportadoPor": "María García López",
+      "tipoContacto": "HOSPITAL",
+      "telefonoContacto": "449 123 4567",
+      "emailContacto": "maria.garcia@hospital.mx",
+      "entidadFederativa": "AGS",
+      "municipio": "Aguascalientes",
+      "hospitalId": "HOSP_001",
+      "fechaReporte": "2026-01-15",
+      "horaReporte": "15:03",
+      "observaciones": "Paciente ingresó por urgencias, se requiere autorización para procedimiento."
+    },
+    "asegurado": {
+      "nombre": "Carlos Eduardo",
+      "paterno": "Martínez",
+      "materno": "Hernández",
+      "sexo": "M",
+      "fechaNacimiento": "2010-05-15",
+      "edad": 15,
+      "curp": "MAHC100515HJCRRD01",
+      "telefono": "449 987 6543",
+      "email": "carlos.martinez@email.com",
+      "direccion": "Av. Universidad 500, Col. San Cayetano",
+      "codigoPostal": "20110"
+    },
+    "datosPoliza": {
+      "poliza": "POL-2024-001234",
+      "codigoCliente": "CLI-5678",
+      "contratante": "Instituto Educativo Guadalajara",
+      "codigoAsegurado": "ASG-9012",
+      "tipoPoliza": "ESCUELA_PRIVADA",
+      "nivelEscolar": "SECUNDARIA",
+      "grado": "3",
+      "grupo": "A",
+      "vigenciaInicio": "2024-01-01",
+      "vigenciaFin": "2024-12-31",
+      "sumaAsegurada": 500000,
+      "verificadoSICAS": true,
+      "verificacionSICAS": {
+        "verificado": true,
+        "fechaVerificacion": "2026-01-15T21:03:46.936Z",
+        "datosCompletos": {
+          "poliza": "POL-2024-001234",
+          "estado": "VIGENTE",
+          "compania": "THONA SEGUROS",
+          "tipoPoliza": "ESCUELA_PRIVADA",
+          "contratante": {
+            "codigo": "CLI-5678",
+            "nombre": "Instituto Educativo Guadalajara",
+            "rfc": "IEG980515ABC"
+          },
+          "asegurado": {
+            "codigo": "ASG-9012",
+            "nombre": "Carlos Eduardo Martínez Hernández",
+            "fechaNacimiento": "2010-05-15",
+            "parentesco": "TITULAR"
+          },
+          "coberturas": [
+            {
+              "tipo": "GASTOS MEDICOS POR ACCIDENTE",
+              "sumaAsegurada": 50000,
+              "deducible": 0
+            },
+            {
+              "tipo": "PERDIDAS ORGANICAS POR ACCIDENTE ESCOLAR",
+              "sumaAsegurada": 100000,
+              "deducible": 0
+            }
+          ],
+          "clausulas": [
+            {
+              "codigo": "A001",
+              "tipo": "ENDOSO DE HOSPITALES",
+              "descripcion": "Red de hospitales autorizados",
+              "vigencia": "28/09/2025"
+            },
+            {
+              "codigo": "A002",
+              "tipo": "SEGURO DE REPATRIACIÓN",
+              "descripcion": "Cobertura de repatriación",
+              "vigencia": "28/09/2025"
+            },
+            {
+              "codigo": "A003",
+              "tipo": "APOYO FUNERARIO 360",
+              "descripcion": "Apoyo funerario completo",
+              "vigencia": "28/09/2025"
+            },
+            {
+              "codigo": "A004",
+              "tipo": "ASISTENCIA PLUS (+)",
+              "descripcion": "Asistencia médica extendida",
+              "vigencia": "28/09/2025"
+            }
+          ],
+          "vigencia": {
+            "inicio": "2024-01-01",
+            "fin": "2024-12-31"
+          },
+          "datosEscolares": {
+            "subgrupo": "AP ACADEMICA",
+            "planPagos": "SEMESTRAL",
+            "categoria": "ALUMNOS, DOCE, ADMIN",
+            "descripcion": "Se cubre a los alumnos, personal docente y administrativo debidamente registrados en la escuela contratante las 24 hrs los 365 días del año",
+            "nombreEscuela": "Instituto Educativo Guadalajara",
+            "nivel": "SECUNDARIA",
+            "grado": "3",
+            "grupo": "A"
+          },
+          "primaTotal": 2500,
+          "moneda": "MXN",
+          "fechaEmision": "2024-01-01",
+          "verificadoEn": "2026-01-15T21:03:46.936Z"
+        },
+        "pdfUrl": "/api/sicas/pdf?poliza=POL-2024-001234&verified=true"
+      }
+    },
+    "datosSiniestro": {
+      "fechaAccidente": "2026-01-15",
+      "horaAccidente": "10:30",
+      "lugarAccidente": "Cancha de futbol de la escuela",
+      "tipoLesion": "CONTUSION_GOLPE",
+      "descripcion": "El estudiante sufrió una caída durante la clase de educación física mientras jugaba futbol. Presenta dolor intenso en el tobillo derecho con inflamación visible.",
+      "parteCuerpoAfectada": "Tobillo derecho",
+      "causaAccidente": "Caída durante actividad deportiva",
+      "testigos": "Prof. Roberto Sánchez (maestro de educación física)"
+    },
+    "datosSeguimiento": {
+      "tipoAtencion": "AMBULATORIA",
+      "medicoTratante": "N/A",
+      "cie10Codes": [
+        {
+          "codigo": "S93.4",
+          "descripcion": "Esguince y torcedura del tobillo"
+        }
+      ],
+      "cptCodes": [
+        "99284 - Atención en el servicio de urgencias (moderada complejidad)"
+      ]
+    },
+    "hospitalEmail": {
+      "hospitalId": "HOSP_001",
+      "hospitalNombre": "Hospital MAC Aguascalientes",
+      "hospitalEmail": "carlos.martinez@email.com",
+      "emailEnviado": true,
+      "emailContenido": "Hola Carlos Eduardo,\n\nHemos registrado tu ingreso en Hospital MAC Aguascalientes.\n\nTU NÚMERO DE REPORTE ES: CASO_1768511066158\n\n--- TU PORTAL DE ATENCIÓN ---\nDesde este portal podrás descargar tu Aviso de Accidente y subir tu identificación oficial (INE) para agilizar tu trámite:\nhttp://localhost:3000/portal/INS_y32bcawt\n\nRecuerda que estamos disponibles 24/7 para cualquier duda sobre tu cobertura.\n\nAtentamente,\nEHealth Platform\nTu Administradora de Salud",
+      "emailFechaEnvio": "2026-01-15T21:04:43.002Z"
+    },
+    "actividades": [
+      {
+        "id": "ACT_1768511066158_1",
+        "casoId": "CASO_1768511066158",
+        "tipo": "CREACION",
+        "descripcion": "Caso creado desde Cabina",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-15T21:04:26.158Z"
+      },
+      {
+        "id": "ACT_1768511066158_2",
+        "casoId": "CASO_1768511066158",
+        "tipo": "DOCUMENTO",
+        "descripcion": "Verificación SICAS completada - Póliza POL-2024-001234",
+        "usuario": "Sistema SICAS",
+        "fecha": "2026-01-15T21:04:26.158Z"
+      },
+      {
+        "id": "ACT_EMAIL_1768511083002",
+        "casoId": "CASO_1768511066158",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación enviada al hospital: Hospital MAC Aguascalientes",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-15T21:04:43.002Z"
+      },
+      {
+        "id": "ACT_EMAIL_1768511087922",
+        "casoId": "CASO_1768511066158",
+        "tipo": "EMAIL",
+        "descripcion": "Notificación enviada al asegurado",
+        "usuario": "Operador Cabina",
+        "fecha": "2026-01-15T21:04:47.922Z"
+      }
+    ],
+    "notas": [],
+    "documentos": [
+      {
+        "id": "DOC_1768511066158_SICAS",
+        "tipo": "SICAS_VERIFICACION",
+        "nombre": "Verificación SICAS POL-2024-001234",
+        "url": "/api/sicas/pdf?poliza=POL-2024-001234&verified=true",
+        "fechaSubida": "2026-01-15T21:04:26.158Z",
+        "subidoPor": "Sistema SICAS"
+      }
+    ],
+    "solicitudes": []
+  }
+]

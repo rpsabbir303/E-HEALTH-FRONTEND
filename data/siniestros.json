@@ -1,0 +1,349 @@
+[
+  {
+    "id": "SIN-2026-001",
+    "polizaId": "POL-2024-001234",
+    "polizaConsecutiva": "66635",
+    "polizaUnica": "52495-02",
+    "contratante": "COMITE ESCOLAR DE ADMINISTRACION PARTICIPATIVA CB 178 TLAPAN",
+    "aseguradoId": "ASG-001234",
+    "aseguradoNombre": "ALEXA FLORES LONGORIA",
+    "numeroReferencia": "TH-065953",
+    "detalleSubgrupo": "59",
+    "tipoSiniestro": "001",
+    "tipoSiniestroDescripcion": "GASTOS MEDICOS POR ACCIDENTE",
+    "causaSiniestro": "S96",
+    "causaSiniestroDescripcion": "TRAUMATISMO SUPERFICIAL DEL TOBILLO Y DEL PIE",
+    "fechaOcurrencia": "2026-01-12",
+    "fechaNotificacion": "2026-01-12",
+    "horaAccidente": "14:40",
+    "lugarAccidente": {
+      "pais": "001",
+      "paisNombre": "MEXICO",
+      "estado": "028",
+      "estadoNombre": "TAMAULIPAS",
+      "municipio": "027",
+      "municipioNombre": "MATAMOROS"
+    },
+    "descripcion": "ESTABA JUGANDO VOLEIBOL SE LE DOBLO EL TOBILLO DERECHO Y SE LO LASTIMA NO PUEDE CAMINAR",
+    "hospitalId": "HSP_GUADALUPE",
+    "hospitalNombre": "HOSPITAL GUADALUPE",
+    "tipoAtencion": "99204",
+    "tipoAtencionDescripcion": "ATENCION EN EL SERVICIO DE URGENCIAS (MODERADA COMPLEJIDAD)",
+    "medicoTratante": "DR. JOSE MARTINEZ",
+    "habitacion": "17",
+    "flujoSiniestro": "SINPAG",
+    "autorizacion": "REQUERIDA",
+    "estatusSiniestro": "ABIERTO",
+    "fechaStatus": "2026-01-12",
+    "montoReserva": 4148.23,
+    "montoPagado": 0,
+    "montoPendiente": 4148.23,
+    "tipoPagoPoliza": null,
+    "tipoReaseguro": null,
+    "franquicia": null,
+    "reservaFranquicia": null,
+    "conceptosPago": [
+      {
+        "descripcion": "HONORARIOS MEDICOS",
+        "autorizadoParaEvento": 2580.23,
+        "procedimiento": "URGENCIAS"
+      },
+      {
+        "descripcion": "MEDICAMENTOS",
+        "autorizadoParaEvento": 1560.00,
+        "procedimiento": "HOSP/HOSPITAL"
+      },
+      {
+        "descripcion": "MISCELANEOS",
+        "autorizadoParaEvento": 8.00,
+        "procedimiento": null
+      }
+    ],
+    "reservas": [
+      {
+        "codigoCobertura": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 175000.00,
+        "reservaMoneda": 4148.23,
+        "pagadoMoneda": 0,
+        "saldoReserva": 4148.23
+      }
+    ],
+    "observaciones": "Paciente atendida en urgencias por traumatismo en tobillo derecho durante actividad deportiva escolar."
+  },
+  {
+    "id": "SIN-2026-002",
+    "polizaId": "POL-2024-002345",
+    "polizaConsecutiva": "66636",
+    "polizaUnica": "52496-02",
+    "contratante": "COLEGIO MONTESSORI LEON",
+    "aseguradoId": "ASG-002345",
+    "aseguradoNombre": "VALENTINA MORALES DIAZ",
+    "numeroReferencia": "TH-065954",
+    "detalleSubgrupo": "45",
+    "tipoSiniestro": "001",
+    "tipoSiniestroDescripcion": "GASTOS MEDICOS POR ACCIDENTE",
+    "causaSiniestro": "T78.4",
+    "causaSiniestroDescripcion": "ALERGIA NO ESPECIFICADA",
+    "fechaOcurrencia": "2026-01-12",
+    "fechaNotificacion": "2026-01-12",
+    "horaAccidente": "08:45",
+    "lugarAccidente": {
+      "pais": "001",
+      "paisNombre": "MEXICO",
+      "estado": "011",
+      "estadoNombre": "GUANAJUATO",
+      "municipio": "020",
+      "municipioNombre": "LEON"
+    },
+    "descripcion": "La menor presentó reacción alérgica después del desayuno escolar. Presenta ronchas en brazos y cara.",
+    "hospitalId": "HSP_SAN_JOSE",
+    "hospitalNombre": "HOSPITAL SAN JOSE",
+    "tipoAtencion": "99283",
+    "tipoAtencionDescripcion": "ATENCION EN EL SERVICIO DE URGENCIAS (BAJA COMPLEJIDAD)",
+    "medicoTratante": "DRA. LAURA MENDEZ",
+    "habitacion": null,
+    "flujoSiniestro": "SINPAG",
+    "autorizacion": "REQUERIDA",
+    "estatusSiniestro": "EN_PROCESO",
+    "fechaStatus": "2026-01-12",
+    "montoReserva": 2500.00,
+    "montoPagado": 0,
+    "montoPendiente": 2500.00,
+    "conceptosPago": [
+      {
+        "descripcion": "HONORARIOS MEDICOS",
+        "autorizadoParaEvento": 1200.00,
+        "procedimiento": "URGENCIAS"
+      },
+      {
+        "descripcion": "MEDICAMENTOS",
+        "autorizadoParaEvento": 1300.00,
+        "procedimiento": "FARMACIA"
+      }
+    ],
+    "reservas": [
+      {
+        "codigoCobertura": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 200000.00,
+        "reservaMoneda": 2500.00,
+        "pagadoMoneda": 0,
+        "saldoReserva": 2500.00
+      }
+    ],
+    "observaciones": "Reacción alérgica leve, paciente estable."
+  },
+  {
+    "id": "SIN-2026-003",
+    "polizaId": "POL-2024-003456",
+    "polizaConsecutiva": "66637",
+    "polizaUnica": "52497-02",
+    "contratante": "INSTITUTO TECNOLOGICO DE CELAYA",
+    "aseguradoId": "ASG-003456",
+    "aseguradoNombre": "RAFAEL ALEJANDRO SORIANO GARCIA",
+    "numeroReferencia": "TH-065955",
+    "detalleSubgrupo": "60",
+    "tipoSiniestro": "001",
+    "tipoSiniestroDescripcion": "GASTOS MEDICOS POR ACCIDENTE",
+    "causaSiniestro": "S52.5",
+    "causaSiniestroDescripcion": "FRACTURA DEL EXTREMO DISTAL DEL RADIO",
+    "fechaOcurrencia": "2026-01-11",
+    "fechaNotificacion": "2026-01-11",
+    "horaAccidente": "13:30",
+    "lugarAccidente": {
+      "pais": "001",
+      "paisNombre": "MEXICO",
+      "estado": "011",
+      "estadoNombre": "GUANAJUATO",
+      "municipio": "007",
+      "municipioNombre": "CELAYA"
+    },
+    "descripcion": "Fractura de antebrazo izquierdo durante clase de educación física. El estudiante cayó mientras realizaba ejercicios en las barras.",
+    "hospitalId": "HSP_ARANDA",
+    "hospitalNombre": "HOSPITAL ARANDA DE LA PARRA",
+    "tipoAtencion": "25600",
+    "tipoAtencionDescripcion": "TRATAMIENTO CERRADO DE FRACTURA DISTAL DE RADIO",
+    "medicoTratante": "DR. FERNANDO MENDEZ",
+    "habitacion": "204",
+    "flujoSiniestro": "SINPAG",
+    "autorizacion": "APROBADA",
+    "estatusSiniestro": "DICTAMEN",
+    "fechaStatus": "2026-01-12",
+    "montoReserva": 18500.00,
+    "montoPagado": 0,
+    "montoPendiente": 18500.00,
+    "conceptosPago": [
+      {
+        "descripcion": "HONORARIOS MEDICOS",
+        "autorizadoParaEvento": 5500.00,
+        "procedimiento": "CIRUGIA"
+      },
+      {
+        "descripcion": "HOSPITALIZACION",
+        "autorizadoParaEvento": 8000.00,
+        "procedimiento": "HOSP/HABITACION"
+      },
+      {
+        "descripcion": "MEDICAMENTOS",
+        "autorizadoParaEvento": 3000.00,
+        "procedimiento": "FARMACIA"
+      },
+      {
+        "descripcion": "MATERIAL QUIRURGICO",
+        "autorizadoParaEvento": 2000.00,
+        "procedimiento": "MATERIAL"
+      }
+    ],
+    "reservas": [
+      {
+        "codigoCobertura": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 150000.00,
+        "reservaMoneda": 15000.00,
+        "pagadoMoneda": 0,
+        "saldoReserva": 15000.00
+      },
+      {
+        "codigoCobertura": "GMXACC",
+        "descripcion": "GASTOS MEDICOS ACCIDENTE COMPLEMENTARIO",
+        "sumaAsegurada": 75000.00,
+        "reservaMoneda": 3500.00,
+        "pagadoMoneda": 0,
+        "saldoReserva": 3500.00
+      }
+    ],
+    "observaciones": "Paciente hospitalizado, requiere seguimiento ortopédico."
+  },
+  {
+    "id": "SIN-2026-004",
+    "polizaId": "POL-2024-004567",
+    "polizaConsecutiva": "66638",
+    "polizaUnica": "52498-02",
+    "contratante": "JARDIN DE NIÑOS ARCOIRIS",
+    "aseguradoId": "ASG-004567",
+    "aseguradoNombre": "SOFIA HERNANDEZ RUIZ",
+    "numeroReferencia": "TH-065956",
+    "detalleSubgrupo": "30",
+    "tipoSiniestro": "001",
+    "tipoSiniestroDescripcion": "GASTOS MEDICOS POR ACCIDENTE",
+    "causaSiniestro": "S00.0",
+    "causaSiniestroDescripcion": "TRAUMATISMO SUPERFICIAL DEL CUERO CABELLUDO",
+    "fechaOcurrencia": "2026-01-11",
+    "fechaNotificacion": "2026-01-11",
+    "horaAccidente": "10:30",
+    "lugarAccidente": {
+      "pais": "001",
+      "paisNombre": "MEXICO",
+      "estado": "011",
+      "estadoNombre": "GUANAJUATO",
+      "municipio": "017",
+      "municipioNombre": "IRAPUATO"
+    },
+    "descripcion": "La menor se golpeó la cabeza al caer de un columpio. Presenta contusión en la frente sin pérdida de conocimiento.",
+    "hospitalId": "HSP_CENTRAL",
+    "hospitalNombre": "HOSPITAL CENTRAL",
+    "tipoAtencion": "99282",
+    "tipoAtencionDescripcion": "ATENCION EN EL SERVICIO DE URGENCIAS (MUY BAJA COMPLEJIDAD)",
+    "medicoTratante": "DR. CARLOS RIVERA",
+    "habitacion": null,
+    "flujoSiniestro": "SINPAG",
+    "autorizacion": "APROBADA",
+    "estatusSiniestro": "PARA_DICTAMEN",
+    "fechaStatus": "2026-01-11",
+    "montoReserva": 1800.00,
+    "montoPagado": 0,
+    "montoPendiente": 1800.00,
+    "conceptosPago": [
+      {
+        "descripcion": "HONORARIOS MEDICOS",
+        "autorizadoParaEvento": 800.00,
+        "procedimiento": "URGENCIAS"
+      },
+      {
+        "descripcion": "ESTUDIOS RADIOLOGICOS",
+        "autorizadoParaEvento": 1000.00,
+        "procedimiento": "RAYOS X"
+      }
+    ],
+    "reservas": [
+      {
+        "codigoCobertura": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 100000.00,
+        "reservaMoneda": 1800.00,
+        "pagadoMoneda": 0,
+        "saldoReserva": 1800.00
+      }
+    ],
+    "observaciones": "Paciente estable, sin signos de alarma neurológica."
+  },
+  {
+    "id": "SIN-2026-005",
+    "polizaId": "POL-2024-005678",
+    "polizaConsecutiva": "66639",
+    "polizaUnica": "52499-02",
+    "contratante": "PREPARATORIA ESTATAL DE COLIMA",
+    "aseguradoId": "ASG-005678",
+    "aseguradoNombre": "EMMANUEL TERRONES VEGA",
+    "numeroReferencia": "TH-065957",
+    "detalleSubgrupo": "70",
+    "tipoSiniestro": "001",
+    "tipoSiniestroDescripcion": "GASTOS MEDICOS POR ACCIDENTE",
+    "causaSiniestro": "S83.4",
+    "causaSiniestroDescripcion": "ESGUINCE Y TORCEDURA DE LIGAMENTO LATERAL DE LA RODILLA",
+    "fechaOcurrencia": "2026-01-10",
+    "fechaNotificacion": "2026-01-10",
+    "horaAccidente": "14:00",
+    "lugarAccidente": {
+      "pais": "001",
+      "paisNombre": "MEXICO",
+      "estado": "006",
+      "estadoNombre": "COLIMA",
+      "municipio": "002",
+      "municipioNombre": "COLIMA"
+    },
+    "descripcion": "Lesión en rodilla durante práctica de basquetbol. Posible lesión de ligamento.",
+    "hospitalId": "HSP_ECHAURRI",
+    "hospitalNombre": "HOSPITAL ECHAURRI",
+    "tipoAtencion": "99213",
+    "tipoAtencionDescripcion": "CONSULTA AMBULATORIA NIVEL MEDIO",
+    "medicoTratante": "DR. MIGUEL ANGEL SANTOS",
+    "habitacion": null,
+    "flujoSiniestro": "SINPAG",
+    "autorizacion": "PENDIENTE",
+    "estatusSiniestro": "SOL_INFO_ADICIONAL",
+    "fechaStatus": "2026-01-12",
+    "montoReserva": 5200.00,
+    "montoPagado": 0,
+    "montoPendiente": 5200.00,
+    "conceptosPago": [
+      {
+        "descripcion": "HONORARIOS MEDICOS",
+        "autorizadoParaEvento": 1500.00,
+        "procedimiento": "CONSULTA"
+      },
+      {
+        "descripcion": "ESTUDIOS RADIOLOGICOS",
+        "autorizadoParaEvento": 1200.00,
+        "procedimiento": "RESONANCIA"
+      },
+      {
+        "descripcion": "REHABILITACION",
+        "autorizadoParaEvento": 2500.00,
+        "procedimiento": "TERAPIA FISICA"
+      }
+    ],
+    "reservas": [
+      {
+        "codigoCobertura": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 180000.00,
+        "reservaMoneda": 5200.00,
+        "pagadoMoneda": 0,
+        "saldoReserva": 5200.00
+      }
+    ],
+    "observaciones": "Se requiere estudio de resonancia magnética para confirmar diagnóstico."
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "U1",
+    "nombre": "Ana Ejecutivo",
+    "email": "ana@ehealth.demo",
+    "rol": "EJECUTIVO",
+    "avatar": "AE",
+    "especialidad": "Operaciones"
+  },
+  {
+    "id": "U2",
+    "nombre": "Luis Coordinador",
+    "email": "luis@ehealth.demo",
+    "rol": "COORDINADOR",
+    "avatar": "LC",
+    "especialidad": "Red Médica"
+  },
+  {
+    "id": "U3",
+    "nombre": "Marta Gerente",
+    "email": "marta@ehealth.demo",
+    "rol": "GERENTE",
+    "avatar": "MG",
+    "especialidad": "Dirección Operativa"
+  },
+  {
+    "id": "U4",
+    "nombre": "Dr. Jorge Auditor",
+    "email": "jorge@ehealth.demo",
+    "rol": "AUDITOR_MEDICO",
+    "avatar": "JA",
+    "especialidad": "Dictamen Médico"
+  }
+]

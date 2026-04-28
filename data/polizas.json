@@ -1,0 +1,277 @@
+[
+  {
+    "id": "POL-2024-001234",
+    "polizaConsecutiva": "66635",
+    "polizaUnica": "52495-02",
+    "vigenciaInicio": "2024-07-15",
+    "vigenciaFin": "2025-07-15",
+    "fechaSolicitud": "2024-07-10",
+    "fechaEmision": "2024-07-15",
+    "producto": "AP ACADEMICA",
+    "tipoPoliza": "COLECTIVA",
+    "codigoCliente": "CLI-456789",
+    "contratante": "COMITE ESCOLAR DE ADMINISTRACION PARTICIPATIVA CB 178 TLAPAN",
+    "tipoAdministracion": "AUTO ADMINISTRADA 12",
+    "categoria": "ALUMNOS",
+    "moneda": "MXN",
+    "estatusPoliza": "VIGENTE",
+    "asegurados": [
+      {
+        "id": "ASG-001234",
+        "numeroEndoso": "292",
+        "nombre": "ALEXA",
+        "paterno": "FLORES",
+        "materno": "LONGORIA",
+        "sexo": "F",
+        "fechaNacimiento": "2009-04-25",
+        "tipoPersona": "FISICA",
+        "tipoDocumento": "CURP",
+        "numeroDocumento": "FOLA090425NGS",
+        "fechaAltaSistema": "2024-08-15",
+        "estatusAsegurado": "VIGENTE",
+        "tipoEndoso": "ESV",
+        "motivoEndoso": "INCLUSION DE ASEGURADO",
+        "subGrupo": "59 - CEAP CETIS 21 LEON A.C."
+      },
+      {
+        "id": "ASG-001235",
+        "numeroEndoso": "293",
+        "nombre": "CARLOS",
+        "paterno": "GONZALEZ",
+        "materno": "RAMIREZ",
+        "sexo": "M",
+        "fechaNacimiento": "2015-05-12",
+        "tipoPersona": "FISICA",
+        "tipoDocumento": "CURP",
+        "numeroDocumento": "GORC150512HGTRMR09",
+        "fechaAltaSistema": "2024-08-16",
+        "estatusAsegurado": "VIGENTE",
+        "tipoEndoso": "ESV",
+        "motivoEndoso": "INCLUSION DE ASEGURADO",
+        "subGrupo": "59 - CEAP CETIS 21 LEON A.C."
+      }
+    ],
+    "coberturas": [
+      {
+        "codigo": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 175000.00,
+        "moneda": "MXN"
+      },
+      {
+        "codigo": "GMXACC",
+        "descripcion": "GASTOS MEDICOS ACCIDENTE COMPLEMENTARIO",
+        "sumaAsegurada": 50000.00,
+        "moneda": "MXN"
+      }
+    ],
+    "agente": {
+      "codigo": "A-12345",
+      "nombre": "Juan Carlos Mendez"
+    }
+  },
+  {
+    "id": "POL-2024-002345",
+    "polizaConsecutiva": "66636",
+    "polizaUnica": "52496-02",
+    "vigenciaInicio": "2024-08-01",
+    "vigenciaFin": "2025-08-01",
+    "fechaSolicitud": "2024-07-25",
+    "fechaEmision": "2024-08-01",
+    "producto": "AP ACADEMICA",
+    "tipoPoliza": "COLECTIVA",
+    "codigoCliente": "CLI-567890",
+    "contratante": "COLEGIO MONTESSORI LEON",
+    "tipoAdministracion": "AUTO ADMINISTRADA 12",
+    "categoria": "ALUMNOS",
+    "moneda": "MXN",
+    "estatusPoliza": "VIGENTE",
+    "asegurados": [
+      {
+        "id": "ASG-002345",
+        "numeroEndoso": "180",
+        "nombre": "VALENTINA",
+        "paterno": "MORALES",
+        "materno": "DIAZ",
+        "sexo": "F",
+        "fechaNacimiento": "2018-08-20",
+        "tipoPersona": "FISICA",
+        "tipoDocumento": "CURP",
+        "numeroDocumento": "MODV180820MGTRLD08",
+        "fechaAltaSistema": "2024-08-10",
+        "estatusAsegurado": "VIGENTE",
+        "tipoEndoso": "ESV",
+        "motivoEndoso": "INCLUSION DE ASEGURADO",
+        "subGrupo": "45 - COLEGIO MONTESSORI"
+      }
+    ],
+    "coberturas": [
+      {
+        "codigo": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 200000.00,
+        "moneda": "MXN"
+      }
+    ],
+    "agente": {
+      "codigo": "A-12346",
+      "nombre": "Maria Elena Soto"
+    }
+  },
+  {
+    "id": "POL-2024-003456",
+    "polizaConsecutiva": "66637",
+    "polizaUnica": "52497-02",
+    "vigenciaInicio": "2024-09-01",
+    "vigenciaFin": "2025-09-01",
+    "fechaSolicitud": "2024-08-20",
+    "fechaEmision": "2024-09-01",
+    "producto": "AP ACADEMICA",
+    "tipoPoliza": "COLECTIVA",
+    "codigoCliente": "CLI-678901",
+    "contratante": "INSTITUTO TECNOLOGICO DE CELAYA",
+    "tipoAdministracion": "ADMINISTRADA",
+    "categoria": "ALUMNOS",
+    "moneda": "MXN",
+    "estatusPoliza": "VIGENTE",
+    "asegurados": [
+      {
+        "id": "ASG-003456",
+        "numeroEndoso": "450",
+        "nombre": "RAFAEL ALEJANDRO",
+        "paterno": "SORIANO",
+        "materno": "GARCIA",
+        "sexo": "M",
+        "fechaNacimiento": "2012-03-15",
+        "tipoPersona": "FISICA",
+        "tipoDocumento": "CURP",
+        "numeroDocumento": "SOGR120315HGTRRL05",
+        "fechaAltaSistema": "2024-09-05",
+        "estatusAsegurado": "VIGENTE",
+        "tipoEndoso": "ESV",
+        "motivoEndoso": "INCLUSION DE ASEGURADO",
+        "subGrupo": "60 - INSTITUTO TECNOLOGICO"
+      }
+    ],
+    "coberturas": [
+      {
+        "codigo": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 150000.00,
+        "moneda": "MXN"
+      },
+      {
+        "codigo": "GMXACC",
+        "descripcion": "GASTOS MEDICOS ACCIDENTE COMPLEMENTARIO",
+        "sumaAsegurada": 75000.00,
+        "moneda": "MXN"
+      }
+    ],
+    "agente": {
+      "codigo": "A-12347",
+      "nombre": "Roberto Hernandez"
+    }
+  },
+  {
+    "id": "POL-2024-004567",
+    "polizaConsecutiva": "66638",
+    "polizaUnica": "52498-02",
+    "vigenciaInicio": "2024-06-01",
+    "vigenciaFin": "2025-06-01",
+    "fechaSolicitud": "2024-05-15",
+    "fechaEmision": "2024-06-01",
+    "producto": "AP ACADEMICA",
+    "tipoPoliza": "COLECTIVA",
+    "codigoCliente": "CLI-789012",
+    "contratante": "JARDIN DE NIÑOS ARCOIRIS",
+    "tipoAdministracion": "AUTO ADMINISTRADA 12",
+    "categoria": "ALUMNOS",
+    "moneda": "MXN",
+    "estatusPoliza": "VIGENTE",
+    "asegurados": [
+      {
+        "id": "ASG-004567",
+        "numeroEndoso": "95",
+        "nombre": "SOFIA",
+        "paterno": "HERNANDEZ",
+        "materno": "RUIZ",
+        "sexo": "F",
+        "fechaNacimiento": "2020-11-08",
+        "tipoPersona": "FISICA",
+        "tipoDocumento": "CURP",
+        "numeroDocumento": "HERS201108MGTRNF04",
+        "fechaAltaSistema": "2024-06-15",
+        "estatusAsegurado": "VIGENTE",
+        "tipoEndoso": "ESV",
+        "motivoEndoso": "INCLUSION DE ASEGURADO",
+        "subGrupo": "30 - JARDIN ARCOIRIS"
+      }
+    ],
+    "coberturas": [
+      {
+        "codigo": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 100000.00,
+        "moneda": "MXN"
+      }
+    ],
+    "agente": {
+      "codigo": "A-12348",
+      "nombre": "Ana Patricia Lopez"
+    }
+  },
+  {
+    "id": "POL-2024-005678",
+    "polizaConsecutiva": "66639",
+    "polizaUnica": "52499-02",
+    "vigenciaInicio": "2024-08-15",
+    "vigenciaFin": "2025-08-15",
+    "fechaSolicitud": "2024-08-01",
+    "fechaEmision": "2024-08-15",
+    "producto": "AP ACADEMICA",
+    "tipoPoliza": "COLECTIVA",
+    "codigoCliente": "CLI-890123",
+    "contratante": "PREPARATORIA ESTATAL DE COLIMA",
+    "tipoAdministracion": "ADMINISTRADA",
+    "categoria": "ALUMNOS",
+    "moneda": "MXN",
+    "estatusPoliza": "VIGENTE",
+    "asegurados": [
+      {
+        "id": "ASG-005678",
+        "numeroEndoso": "520",
+        "nombre": "EMMANUEL",
+        "paterno": "TERRONES",
+        "materno": "VEGA",
+        "sexo": "M",
+        "fechaNacimiento": "2008-02-28",
+        "tipoPersona": "FISICA",
+        "tipoDocumento": "CURP",
+        "numeroDocumento": "TEVE080228HCLRGM02",
+        "fechaAltaSistema": "2024-08-20",
+        "estatusAsegurado": "VIGENTE",
+        "tipoEndoso": "ESV",
+        "motivoEndoso": "INCLUSION DE ASEGURADO",
+        "subGrupo": "70 - PREPA ESTATAL COLIMA"
+      }
+    ],
+    "coberturas": [
+      {
+        "codigo": "GMXA",
+        "descripcion": "GASTOS MEDICOS POR ACCIDENTE",
+        "sumaAsegurada": 180000.00,
+        "moneda": "MXN"
+      },
+      {
+        "codigo": "GMXACC",
+        "descripcion": "GASTOS MEDICOS ACCIDENTE COMPLEMENTARIO",
+        "sumaAsegurada": 50000.00,
+        "moneda": "MXN"
+      }
+    ],
+    "agente": {
+      "codigo": "A-12349",
+      "nombre": "Fernando Diaz"
+    }
+  }
+]
